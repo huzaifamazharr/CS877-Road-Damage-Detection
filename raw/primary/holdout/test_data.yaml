@@ -1,0 +1,10 @@
+path: /kaggle/working/RDD2022_CS877_12K
+train: images/train
+val: images/val
+test: images/test
+nc: 4
+names:
+  0: D00_Longitudinal
+  1: D10_Transverse
+  2: D20_Alligator
+  3: D40_Pothole

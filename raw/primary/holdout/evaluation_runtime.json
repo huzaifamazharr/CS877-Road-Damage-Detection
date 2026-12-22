@@ -1,0 +1,19 @@
+{
+  "cuda": "13.0",
+  "device": 0,
+  "gpu": "Tesla T4",
+  "source_sha256": {
+    "cfg/default.yaml": "f0f0ae81e4b3f4b6f4b8074fc99f830504859fd033171cae567bc278c3f03f8f",
+    "data/build.py": "b4f3278f206575585c2bbc1e09fc9d4d56553e8d6051a7beb550eb75160be467",
+    "engine/validator.py": "bb2e783b177ee4d5bd80f34b32890c7f13490447c5eea663afb87e31c3a87753",
+    "models/yolo/detect/val.py": "3cbcd966c9eff22e57773d85f4aa44ac8481cdcd9a162e982b5ae8ae2646eeca",
+    "nn/autobackend.py": "1db19ac47756a9798313fe3bac671047892d1b5416f53fcd55854dc3517a6cf8",
+    "nn/modules/block.py": "cca26c2b295351ebdca179795e02e08cf4052dc71d9c2da9cb870080f2b8dc35",
+    "nn/tasks.py": "606f0fe80c7e3da78fa7370ef4ae4b1a884b63986ef3db06f800e2b3092f3a28",
+    "utils/loss.py": "f070719f22f408e9c3cae373fa0b1a5afd72d1837c7128f3ab434ae01b908d14",
+    "utils/metrics.py": "4367ebfb03997bfc43245c6143b68dfe679dc36c2e9ed6337d95f5701869a840"
+  },
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "ultralytics": "8.4.219"
+}

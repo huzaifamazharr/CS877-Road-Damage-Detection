@@ -1,0 +1,520 @@
+{
+  "baseline": {
+    "audit_sha256": "99301c5181fc7c437bbed0566c980cf0ad496a17dc0a7f667a1fd2aa5ac83d2a",
+    "best_logged_epoch": 25,
+    "best_sha256": "915fbf6d05baa1baef20c4998ffa386744304a042004bfdab8ba15c790194741",
+    "curves": [
+      {
+        "epoch": 1,
+        "mAP50": 5e-05,
+        "mAP50-95": 1e-05
+      },
+      {
+        "epoch": 2,
+        "mAP50": 0.00295,
+        "mAP50-95": 0.0007
+      },
+      {
+        "epoch": 3,
+        "mAP50": 0.00209,
+        "mAP50-95": 0.00046
+      },
+      {
+        "epoch": 4,
+        "mAP50": 0.03624,
+        "mAP50-95": 0.00948
+      },
+      {
+        "epoch": 5,
+        "mAP50": 0.04031,
+        "mAP50-95": 0.01098
+      },
+      {
+        "epoch": 6,
+        "mAP50": 0.08663,
+        "mAP50-95": 0.03017
+      },
+      {
+        "epoch": 7,
+        "mAP50": 0.12683,
+        "mAP50-95": 0.04348
+      },
+      {
+        "epoch": 8,
+        "mAP50": 0.12676,
+        "mAP50-95": 0.04932
+      },
+      {
+        "epoch": 9,
+        "mAP50": 0.16004,
+        "mAP50-95": 0.05598
+      },
+      {
+        "epoch": 10,
+        "mAP50": 0.19433,
+        "mAP50-95": 0.07675
+      },
+      {
+        "epoch": 11,
+        "mAP50": 0.19813,
+        "mAP50-95": 0.07271
+      },
+      {
+        "epoch": 12,
+        "mAP50": 0.22198,
+        "mAP50-95": 0.08765
+      },
+      {
+        "epoch": 13,
+        "mAP50": 0.23627,
+        "mAP50-95": 0.09137
+      },
+      {
+        "epoch": 14,
+        "mAP50": 0.25236,
+        "mAP50-95": 0.10085
+      },
+      {
+        "epoch": 15,
+        "mAP50": 0.28383,
+        "mAP50-95": 0.11214
+      },
+      {
+        "epoch": 16,
+        "mAP50": 0.29821,
+        "mAP50-95": 0.11815
+      },
+      {
+        "epoch": 17,
+        "mAP50": 0.3203,
+        "mAP50-95": 0.12883
+      },
+      {
+        "epoch": 18,
+        "mAP50": 0.32974,
+        "mAP50-95": 0.13788
+      },
+      {
+        "epoch": 19,
+        "mAP50": 0.35011,
+        "mAP50-95": 0.14905
+      },
+      {
+        "epoch": 20,
+        "mAP50": 0.36777,
+        "mAP50-95": 0.15526
+      },
+      {
+        "epoch": 21,
+        "mAP50": 0.37981,
+        "mAP50-95": 0.16388
+      },
+      {
+        "epoch": 22,
+        "mAP50": 0.38405,
+        "mAP50-95": 0.16612
+      },
+      {
+        "epoch": 23,
+        "mAP50": 0.38185,
+        "mAP50-95": 0.16658
+      },
+      {
+        "epoch": 24,
+        "mAP50": 0.39055,
+        "mAP50-95": 0.17028
+      },
+      {
+        "epoch": 25,
+        "mAP50": 0.39617,
+        "mAP50-95": 0.17126
+      }
+    ],
+    "elapsed_seconds": 1878.0015656469996,
+    "original_archive_sha256": "aa70da18a73f9491a1f2a26cec1fe4a1da4aaa77903f4527a693eaa52313fa5f",
+    "results_csv_sha256": "695f0f8306ea8f175927e6c8d019bdfe26b628112f5d07d6db178319aaceb02e",
+    "saved_args": {
+      "agnostic_nms": false,
+      "amp": true,
+      "angle": 1.0,
+      "augment": false,
+      "auto_augment": "randaugment",
+      "batch": 32,
+      "bgr": 0.0,
+      "box": 7.5,
+      "cache": false,
+      "cfg": null,
+      "channels_last": false,
+      "classes": null,
+      "close_mosaic": 10,
+      "cls": 0.5,
+      "cls_pw": 0.0,
+      "cls_remap": true,
+      "compile": false,
+      "conf": null,
+      "copy_paste": 0.0,
+      "copy_paste_mode": "flip",
+      "cos_lr": true,
+      "cutmix": 0.0,
+      "data": "/kaggle/working/CS877_Phase06_Matched25/train_val_only.yaml",
+      "degrees": 5.0,
+      "deterministic": true,
+      "device": "0",
+      "dfl": 1.5,
+      "dgrad": 0.5,
+      "dis": 6.0,
+      "distill_model": null,
+      "dlam": 1.0,
+      "dlog": 1.0,
+      "dnn": false,
+      "dropout": 0.0,
+      "dynamic": false,
+      "embed": null,
+      "epochs": 25,
+      "erasing": 0.4,
+      "exist_ok": false,
+      "fliplr": 0.5,
+      "flipud": 0.0,
+      "format": "torchscript",
+      "fraction": 1.0,
+      "freeze": null,
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "imgsz": 640,
+      "iou": null,
+      "kobj": 1.0,
+      "line_width": null,
+      "lr0": 0.01,
+      "lrf": 0.01,
+      "mask_ratio": 4,
+      "max_det": 300,
+      "mixup": 0.0,
+      "mode": "train",
+      "model": "/kaggle/working/CS877_Phase03_Models/yolov8n_cs877_baseline.yaml",
+      "momentum": 0.937,
+      "mosaic": 1.0,
+      "multi_scale": 0.0,
+      "name": "baseline_seed0",
+      "nbs": 32,
+      "nms": null,
+      "opset": null,
+      "optimize": false,
+      "optimizer": "SGD",
+      "overlap_mask": true,
+      "patience": 0,
+      "perspective": 0.0,
+      "plots": false,
+      "pose": 12.0,
+      "pretrained": false,
+      "profile": false,
+      "project": "/kaggle/working/CS877_Phase06_Matched25/runs",
+      "quantize": null,
+      "rect": false,
+      "resume": false,
+      "retina_masks": false,
+      "rle": 1.0,
+      "save": true,
+      "save_conf": false,
+      "save_crop": false,
+      "save_dir": "/kaggle/working/CS877_Phase06_Matched25/runs/baseline_seed0",
+      "save_frames": false,
+      "save_json": false,
+      "save_period": -1,
+      "save_txt": false,
+      "scale": 0.5,
+      "seed": 0,
+      "shear": 0.0,
+      "show": false,
+      "show_boxes": true,
+      "show_conf": true,
+      "show_labels": true,
+      "simplify": true,
+      "single_cls": false,
+      "source": null,
+      "split": "val",
+      "stream_buffer": false,
+      "task": "detect",
+      "tile": false,
+      "tile_overlap": 0.2,
+      "time": null,
+      "tracker": "tracktrack.yaml",
+      "translate": 0.1,
+      "val": true,
+      "verbose": true,
+      "vid_stride": 1,
+      "visualize": false,
+      "warmup_bias_lr": 0.1,
+      "warmup_epochs": 3.0,
+      "warmup_momentum": 0.8,
+      "weight_decay": 0.0005,
+      "workers": 2,
+      "workspace": null
+    },
+    "validation": {
+      "metrics/mAP50(B)": 0.39581877285931144,
+      "metrics/mAP50-95(B)": 0.17120531355969582,
+      "metrics/precision(B)": 0.4783507457160966,
+      "metrics/recall(B)": 0.3923172064637749
+    }
+  },
+  "custom": {
+    "audit_sha256": "98e7dc414be35afa81210802f4f64a960a5beb8ab9c645582b70f0582971a00e",
+    "best_logged_epoch": 25,
+    "best_sha256": "5eadf3b35f639bcbbc2746be2448ff6ed1a061fc3b7f8395978eeeb5660adfcb",
+    "curves": [
+      {
+        "epoch": 1,
+        "mAP50": 0.00119,
+        "mAP50-95": 0.00021
+      },
+      {
+        "epoch": 2,
+        "mAP50": 0.00508,
+        "mAP50-95": 0.00099
+      },
+      {
+        "epoch": 3,
+        "mAP50": 0.02401,
+        "mAP50-95": 0.00665
+      },
+      {
+        "epoch": 4,
+        "mAP50": 0.00807,
+        "mAP50-95": 0.00223
+      },
+      {
+        "epoch": 5,
+        "mAP50": 0.10144,
+        "mAP50-95": 0.03092
+      },
+      {
+        "epoch": 6,
+        "mAP50": 0.13103,
+        "mAP50-95": 0.04482
+      },
+      {
+        "epoch": 7,
+        "mAP50": 0.12376,
+        "mAP50-95": 0.04418
+      },
+      {
+        "epoch": 8,
+        "mAP50": 0.14878,
+        "mAP50-95": 0.05798
+      },
+      {
+        "epoch": 9,
+        "mAP50": 0.18831,
+        "mAP50-95": 0.07104
+      },
+      {
+        "epoch": 10,
+        "mAP50": 0.20782,
+        "mAP50-95": 0.08059
+      },
+      {
+        "epoch": 11,
+        "mAP50": 0.23578,
+        "mAP50-95": 0.09153
+      },
+      {
+        "epoch": 12,
+        "mAP50": 0.22467,
+        "mAP50-95": 0.0875
+      },
+      {
+        "epoch": 13,
+        "mAP50": 0.26198,
+        "mAP50-95": 0.10388
+      },
+      {
+        "epoch": 14,
+        "mAP50": 0.2755,
+        "mAP50-95": 0.11428
+      },
+      {
+        "epoch": 15,
+        "mAP50": 0.28254,
+        "mAP50-95": 0.11414
+      },
+      {
+        "epoch": 16,
+        "mAP50": 0.31849,
+        "mAP50-95": 0.1315
+      },
+      {
+        "epoch": 17,
+        "mAP50": 0.33395,
+        "mAP50-95": 0.14009
+      },
+      {
+        "epoch": 18,
+        "mAP50": 0.34625,
+        "mAP50-95": 0.14814
+      },
+      {
+        "epoch": 19,
+        "mAP50": 0.35847,
+        "mAP50-95": 0.15292
+      },
+      {
+        "epoch": 20,
+        "mAP50": 0.37116,
+        "mAP50-95": 0.16049
+      },
+      {
+        "epoch": 21,
+        "mAP50": 0.38404,
+        "mAP50-95": 0.16676
+      },
+      {
+        "epoch": 22,
+        "mAP50": 0.39034,
+        "mAP50-95": 0.17138
+      },
+      {
+        "epoch": 23,
+        "mAP50": 0.39715,
+        "mAP50-95": 0.17684
+      },
+      {
+        "epoch": 24,
+        "mAP50": 0.40024,
+        "mAP50-95": 0.1781
+      },
+      {
+        "epoch": 25,
+        "mAP50": 0.40464,
+        "mAP50-95": 0.18025
+      }
+    ],
+    "elapsed_seconds": 2019.0503704400007,
+    "original_archive_sha256": "fd1eed82b8e41149b1feae13beff78f13c7b57d786bb29263371775b0f02d8a0",
+    "results_csv_sha256": "6156d4c9ec26e572e10f32c0b3225c5d7ebdf94e20d8355311909d6c50723435",
+    "saved_args": {
+      "agnostic_nms": false,
+      "amp": true,
+      "angle": 1.0,
+      "augment": false,
+      "auto_augment": "randaugment",
+      "batch": 32,
+      "bgr": 0.0,
+      "box": 7.5,
+      "cache": false,
+      "cfg": null,
+      "channels_last": false,
+      "classes": null,
+      "close_mosaic": 10,
+      "cls": 0.5,
+      "cls_pw": 0.0,
+      "cls_remap": true,
+      "compile": false,
+      "conf": null,
+      "copy_paste": 0.0,
+      "copy_paste_mode": "flip",
+      "cos_lr": true,
+      "cutmix": 0.0,
+      "data": "/kaggle/working/CS877_Phase06_Matched25/train_val_only.yaml",
+      "degrees": 5.0,
+      "deterministic": true,
+      "device": "0",
+      "dfl": 1.5,
+      "dgrad": 0.5,
+      "dis": 6.0,
+      "distill_model": null,
+      "dlam": 1.0,
+      "dlog": 1.0,
+      "dnn": false,
+      "dropout": 0.0,
+      "dynamic": false,
+      "embed": null,
+      "epochs": 25,
+      "erasing": 0.4,
+      "exist_ok": false,
+      "fliplr": 0.5,
+      "flipud": 0.0,
+      "format": "torchscript",
+      "fraction": 1.0,
+      "freeze": null,
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "imgsz": 640,
+      "iou": null,
+      "kobj": 1.0,
+      "line_width": null,
+      "lr0": 0.01,
+      "lrf": 0.01,
+      "mask_ratio": 4,
+      "max_det": 300,
+      "mixup": 0.0,
+      "mode": "train",
+      "model": "/kaggle/working/CS877_Phase03_Models/yolov8n_cs877_baseline.yaml",
+      "momentum": 0.937,
+      "mosaic": 1.0,
+      "multi_scale": 0.0,
+      "name": "custom_seed0",
+      "nbs": 32,
+      "nms": null,
+      "opset": null,
+      "optimize": false,
+      "optimizer": "SGD",
+      "overlap_mask": true,
+      "patience": 0,
+      "perspective": 0.0,
+      "plots": false,
+      "pose": 12.0,
+      "pretrained": false,
+      "profile": false,
+      "project": "/kaggle/working/CS877_Phase06_Matched25/runs",
+      "quantize": null,
+      "rect": false,
+      "resume": false,
+      "retina_masks": false,
+      "rle": 1.0,
+      "save": true,
+      "save_conf": false,
+      "save_crop": false,
+      "save_dir": "/kaggle/working/CS877_Phase06_Matched25/runs/custom_seed0",
+      "save_frames": false,
+      "save_json": false,
+      "save_period": -1,
+      "save_txt": false,
+      "scale": 0.5,
+      "seed": 0,
+      "shear": 0.0,
+      "show": false,
+      "show_boxes": true,
+      "show_conf": true,
+      "show_labels": true,
+      "simplify": true,
+      "single_cls": false,
+      "source": null,
+      "split": "val",
+      "stream_buffer": false,
+      "task": "detect",
+      "tile": false,
+      "tile_overlap": 0.2,
+      "time": null,
+      "tracker": "tracktrack.yaml",
+      "translate": 0.1,
+      "val": true,
+      "verbose": true,
+      "vid_stride": 1,
+      "visualize": false,
+      "warmup_bias_lr": 0.1,
+      "warmup_epochs": 3.0,
+      "warmup_momentum": 0.8,
+      "weight_decay": 0.0005,
+      "workers": 2,
+      "workspace": null
+    },
+    "validation": {
+      "metrics/mAP50(B)": 0.40455099939194894,
+      "metrics/mAP50-95(B)": 0.18022158334232913,
+      "metrics/precision(B)": 0.4809723481231939,
+      "metrics/recall(B)": 0.39093160447144265
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "dataset_name": "RDD2022_CS877_12K",
+  "split_seed": 2026,
+  "images_per_split": {
+    "train": 8400,
+    "val": 1200,
+    "test": 2400
+  },
+  "total_images": 12000,
+  "verified_image_label_pairs": 12000,
+  "manifest_sha256": "5315b5fa2bccdbbbaf2f124c1b5b2d15bf9cb01cc2bf48e20616bf53c9fb24d8",
+  "backup_type": "Compact recovery backup",
+  "source_dataset": "aliabdelmenam/rdd-2022",
+  "images_in_recovery_zip": false,
+  "limitations": "Recovery requires the original source images. Reconstructed images must match the saved SHA-256 hashes."
+}

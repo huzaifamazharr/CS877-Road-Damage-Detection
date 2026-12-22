@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "dataset_manifest_sha256": "5315b5fa2bccdbbbaf2f124c1b5b2d15bf9cb01cc2bf48e20616bf53c9fb24d8",
+  "dataset_recovery_sha256": "b47c2afcaae736e3c1a76e8aef57267ee69336cc1c255dc3cb014e8df7152f75",
+  "custom_module_sha256": "bffde35c91f2ef0ba9d1c896ed015be787fb30ab5d96536ef4a1a9b241caf0f2",
+  "ultralytics_wheel_sha256": "523c449512daffd4cd7e64e9e7bd6e929bd6cd6e3c9b895d8b6d418339e449f1",
+  "baseline_parameters": 3011628,
+  "custom_parameters": 2559060,
+  "files_sha256": {
+    "CS877_RDD2022_12K_recovery.zip": "b47c2afcaae736e3c1a76e8aef57267ee69336cc1c255dc3cb014e8df7152f75",
+    "CS877_Phase02_Runtime/ultralytics-8.4.219-py3-none-any.whl": "523c449512daffd4cd7e64e9e7bd6e929bd6cd6e3c9b895d8b6d418339e449f1",
+    "CS877_Phase03_Models/cs877_custom.py": "bffde35c91f2ef0ba9d1c896ed015be787fb30ab5d96536ef4a1a9b241caf0f2",
+    "CS877_Phase03_Models/yolov8n_cs877_baseline.yaml": "f0d46490b5f209f74b9d3863d1e0f08986559c4dba656f84b01e8e16e4d13110",
+    "CS877_Phase03_Models/baseline_smoke.json": "5a2fc4ba600dd02df5c9369374bb3d8a00537b28d202e462ab302089fb15aa53",
+    "CS877_Phase03_Models/baseline_layers.json": "c48eadea6fbe90197daeb9a6f8492afa203e0587375380252d87e90ebc23d325",
+    "CS877_Phase03_Models/stock_loss_trainer_source.txt": "6b61c8262e070e974aaa8f2f55522b7d346633fa22eb62dc9ed274ef30c0fc65",
+    "CS877_Phase03_Models/custom_smoke.json": "0f9efe3af7e8587231665b24a2a3a3f2561c5a643c2d7b95102dfa89f56bc11b",
+    "CS877_Phase02_Runtime/pinned_runtime.json": "d6e3296d9d8270bd93d5ee897e4957dd62e44e80c5bea2fa9d8def9bbe410f40",
+    "CS877_Phase02_Runtime/protected_constraints.txt": "c19c750c7b02c1be8734fc6d8a5386f4889775a63b6b6f28682b09a83ad5d4f8",
+    "CS877_Phase02_Runtime/runtime_inventory.json": "7e359f558ee08c15d3baf7c2e0447f2b2c452911af3f8a95ca08770fbac39b7d"
+  },
+  "recovery_requires_original_rdd2022_images": true,
+  "model_training_completed": false
+}

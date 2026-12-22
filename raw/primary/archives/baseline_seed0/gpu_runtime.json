@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "ultralytics": "8.4.219",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "cuda": "13.0",
+  "gpu_names": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "selected_device": 0,
+  "gpu_memory_gib": 14.56,
+  "protected_packages_unchanged": true,
+  "protected_versions": {
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "numpy": "2.1.3",
+    "pillow": "13.0.0",
+    "pyyaml": "6.0.3"
+  },
+  "additional_versions": {
+    "nvidia-ml-py": "13.620.70",
+    "ultralytics-thop": "2.2.6",
+    "ultralytics-platform": "0.2.14",
+    "httpx2": "2.18.1",
+    "httpcore2": "2.18.1"
+  },
+  "source_sha256": {
+    "nn/tasks.py": "606f0fe80c7e3da78fa7370ef4ae4b1a884b63986ef3db06f800e2b3092f3a28",
+    "utils/loss.py": "f070719f22f408e9c3cae373fa0b1a5afd72d1837c7128f3ab434ae01b908d14",
+    "nn/modules/block.py": "cca26c2b295351ebdca179795e02e08cf4052dc71d9c2da9cb870080f2b8dc35",
+    "cfg/models/v8/yolov8.yaml": "405a3c302eb6096103a99af4d82c1d2d8b2bbff469a228c55aac944b2c19672a",
+    "models/yolo/detect/train.py": "d9cb26e19052b6a4c41287e4f17e6f2ece595d28f508574f677f0e04ef8b16d2"
+  },
+  "custom_module_sha256": "bffde35c91f2ef0ba9d1c896ed015be787fb30ab5d96536ef4a1a9b241caf0f2",
+  "optimizer_steps": 0
+}

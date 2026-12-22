@@ -1,0 +1,50 @@
+{
+  "CS877_GPU_Recovery.zip": {
+    "sha256": "cc6085a8afdc8e725db4629beb4f40ee31510bd9290955bc728afb7cc7757c90",
+    "verified_members": 11
+  },
+  "CS877_Phase07_Holdout_Evidence.zip": {
+    "sha256": "b1e4c4cdc595df1d76518eae0a213d0d5768a8ab88e35b10fbbf9b7d9f7c7aea",
+    "verified_members": 131
+  },
+  "CS877_Phase08_50Epoch_Analysis.zip": {
+    "sha256": "1cc38d4f002a8ff1228dc0d207e7c251ef26494d56122bd1ea81b518eadf6ec2",
+    "verified_members": 9
+  },
+  "CS877_RDD2022_12K_recovery_2.zip": {
+    "sha256": "b47c2afcaae736e3c1a76e8aef57267ee69336cc1c255dc3cb014e8df7152f75",
+    "verified_members": 0
+  },
+  "baseline_seed0_50ep_complete.zip": {
+    "sha256": "5e0ca09315fb908e5ec3950c710d4546cdd6a4717a0c07c1c00541760b03c956",
+    "verified_members": 12
+  },
+  "baseline_seed0_complete.zip": {
+    "sha256": "aa70da18a73f9491a1f2a26cec1fe4a1da4aaa77903f4527a693eaa52313fa5f",
+    "verified_members": 11
+  },
+  "baseline_seed123_complete.zip": {
+    "sha256": "b99f05f71d474df06a7bfa4390867c7a0d428a0a93b84751912b5afaea2ab542",
+    "verified_members": 11
+  },
+  "baseline_seed42_complete.zip": {
+    "sha256": "cdce550f661ad6fe50df7d88e8d7ece8231629afac866163fd594e6b42b231af",
+    "verified_members": 11
+  },
+  "custom_seed0_50ep_complete.zip": {
+    "sha256": "9f9990c48ee1d251e270342918769423f37218a649d035261592f05f3266f7ab",
+    "verified_members": 12
+  },
+  "custom_seed0_complete.zip": {
+    "sha256": "fd1eed82b8e41149b1feae13beff78f13c7b57d786bb29263371775b0f02d8a0",
+    "verified_members": 11
+  },
+  "custom_seed123_complete.zip": {
+    "sha256": "65176a9ab7aabde3d6d164ba48772d2bb35b4216277e1e878360c040a758722e",
+    "verified_members": 11
+  },
+  "custom_seed42_complete.zip": {
+    "sha256": "11a81d9379fa30c871b1c46adbff15a1ee047ab1554958ed91a163e1c8e41437",
+    "verified_members": 11
+  }
+}

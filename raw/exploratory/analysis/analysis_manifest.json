@@ -1,0 +1,11 @@
+{
+  "baseline_50_results.csv": "9b4d78b31bf8c977af4a0fd96bc830d4fe7325903958b320925e6140b0d6e3f1",
+  "baseline_50_training_audit.json": "834bb1c9482e11417f4630c8b3795225560c6a85837d9dd2e310d8158c6cc805",
+  "comparison_report.json": "8e5a642873a666b3f20889350afab33e5eed15f54db3707d2ecbdc7d0bc74aa2",
+  "custom_50_results.csv": "e5e7dc67942c635a84e6481f829fc9afc5ccc15012753ad5deb018615a075e09",
+  "custom_50_training_audit.json": "0a57dd61f94e8867ac8364f335846d72a46daa3e7cee1e35b1e4ced8c14b31e5",
+  "protocol.json": "f75ecb0e28e895a96a8014df26b092c1c3eae1c08dce0876ab53ef403d14bd62",
+  "reference25_seed0.json": "ef8da53038ae082960cad56e382c64bb6323d6247d73e3dc836bcc0e9105541d",
+  "validation_budget_comparison.csv": "0b80bf11f89a743c4ef108fa46af50840cbd0dc8d510c2a48dd69a58ec8b6578",
+  "validation_learning_curves.png": "629eecdf9311c396d623e42e4ce95911f2d638e422c5ebf2c1383e99efe5ede0"
+}

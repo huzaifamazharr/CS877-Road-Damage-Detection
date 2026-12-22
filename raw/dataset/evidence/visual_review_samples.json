@@ -1,0 +1,105 @@
+{
+  "seed": 2026,
+  "samples": [
+    {
+      "image": "train/images/Japan_003129.jpg",
+      "stem": "Japan_003129",
+      "highlighted_raw_id": 0
+    },
+    {
+      "image": "train/images/India_005868.jpg",
+      "stem": "India_005868",
+      "highlighted_raw_id": 0
+    },
+    {
+      "image": "train/images/China_MotorBike_001620.jpg",
+      "stem": "China_MotorBike_001620",
+      "highlighted_raw_id": 0
+    },
+    {
+      "image": "train/images/United_States_003894.jpg",
+      "stem": "United_States_003894",
+      "highlighted_raw_id": 0
+    },
+    {
+      "image": "train/images/Czech_000670.jpg",
+      "stem": "Czech_000670",
+      "highlighted_raw_id": 1
+    },
+    {
+      "image": "train/images/United_States_002668.jpg",
+      "stem": "United_States_002668",
+      "highlighted_raw_id": 1
+    },
+    {
+      "image": "train/images/Japan_007265.jpg",
+      "stem": "Japan_007265",
+      "highlighted_raw_id": 1
+    },
+    {
+      "image": "train/images/United_States_001574.jpg",
+      "stem": "United_States_001574",
+      "highlighted_raw_id": 1
+    },
+    {
+      "image": "train/images/Japan_012176.jpg",
+      "stem": "Japan_012176",
+      "highlighted_raw_id": 2
+    },
+    {
+      "image": "train/images/Japan_000137.jpg",
+      "stem": "Japan_000137",
+      "highlighted_raw_id": 2
+    },
+    {
+      "image": "train/images/India_004479.jpg",
+      "stem": "India_004479",
+      "highlighted_raw_id": 2
+    },
+    {
+      "image": "train/images/Japan_007347.jpg",
+      "stem": "Japan_007347",
+      "highlighted_raw_id": 2
+    },
+    {
+      "image": "train/images/India_000353.jpg",
+      "stem": "India_000353",
+      "highlighted_raw_id": 3
+    },
+    {
+      "image": "train/images/Japan_008869.jpg",
+      "stem": "Japan_008869",
+      "highlighted_raw_id": 3
+    },
+    {
+      "image": "train/images/Japan_008756.jpg",
+      "stem": "Japan_008756",
+      "highlighted_raw_id": 3
+    },
+    {
+      "image": "train/images/Japan_006929.jpg",
+      "stem": "Japan_006929",
+      "highlighted_raw_id": 3
+    },
+    {
+      "image": "train/images/India_005713.jpg",
+      "stem": "India_005713",
+      "highlighted_raw_id": 4
+    },
+    {
+      "image": "train/images/India_004556.jpg",
+      "stem": "India_004556",
+      "highlighted_raw_id": 4
+    },
+    {
+      "image": "train/images/India_001887.jpg",
+      "stem": "India_001887",
+      "highlighted_raw_id": 4
+    },
+    {
+      "image": "train/images/Czech_000083.jpg",
+      "stem": "Czech_000083",
+      "highlighted_raw_id": 4
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "images_per_split": {
+    "test": 2400,
+    "val": 1200,
+    "train": 8400
+  },
+  "country_split_counts": {
+    "Japan": {
+      "test": 800,
+      "val": 400,
+      "train": 2800
+    },
+    "India": {
+      "test": 600,
+      "val": 300,
+      "train": 2100
+    },
+    "Czech": {
+      "test": 300,
+      "val": 150,
+      "train": 1050
+    },
+    "United_States": {
+      "test": 400,
+      "val": 200,
+      "train": 1400
+    },
+    "China_MotorBike": {
+      "test": 300,
+      "val": 150,
+      "train": 1050
+    }
+  },
+  "class_boxes_by_split": {
+    "test": {
+      "1": 780,
+      "2": 917,
+      "3": 575,
+      "0": 1552
+    },
+    "val": {
+      "2": 455,
+      "0": 809,
+      "3": 298,
+      "1": 426
+    },
+    "train": {
+      "2": 3228,
+      "1": 3031,
+      "3": 1922,
+      "0": 5459
+    }
+  },
+  "original_empty_negative_images": {
+    "test": 558,
+    "val": 298,
+    "train": 2128
+  },
+  "rejected_candidate_count": 90,
+  "rejected_reasons_sample": [
+    {
+      "split": "val",
+      "country": "India",
+      "stem": "India_002006",
+      "reason": "Cross-split dHash <=3 candidate ('India_005893', 'test')"
+    },
+    {
+      "split": "val",
+      "country": "India",
+      "stem": "India_008053",
+      "reason": "Cross-split dHash <=3 candidate ('India_009124', 'test')"
+    },
+    {
+      "split": "val",
+      "country": "India",
+      "stem": "India_004025",
+      "reason": "Cross-split dHash <=3 candidate ('India_009124', 'test')"
+    },
+    {
+      "split": "val",
+      "country": "India",
+      "stem": "India_008582",
+      "reason": "Cross-split dHash <=3 candidate ('India_008333', 'test')"
+    },
+    {
+      "split": "val",
+      "country": "China_MotorBike",
+      "stem": "China_MotorBike_000158",
+      "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_000734', 'test')"
+    },
+    {
+      "split": "val",
+      "country": "China_MotorBike",
+      "stem": "China_MotorBike_000193",
+      "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_001864', 'test')"
+    },
+    {
+      "split": "val",
+      "country": "China_MotorBike",
+      "stem": "China_MotorBike_000038",
+      "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_000059', 'test')"
+    },
+    {
+      "split": "val",
+      "country": "China_MotorBike",
+      "stem": "China_MotorBike_000179",
+      "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_000724', 'test')"
+    },
+    {
+      "split": "val",
+      "country": "China_MotorBike",
+      "stem": "China_MotorBike_001438",
+      "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_000084', 'test')"
+    },
+    {
+      "split": "val",
+      "country": "China_MotorBike",
+      "stem": "China_MotorBike_000222",
+      "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_000387', 'test')"
+    }
+  ],
+  "exact_byte_duplicate_images_in_final": 0,
+  "cross_split_dhash_distance_le_3_in_final": 0,
+  "filename_blocks_across_splits": 0,
+  "removed_non_target_boxes": 2852,
+  "limitations": [
+    "dHash distance <=3 screening is approximate, not proof of scene-level independence.",
+    "Filename blocks are only a proxy for related scenes.",
+    "Semantic annotation quality is imperfect; no manual relabeling."
+  ]
+}

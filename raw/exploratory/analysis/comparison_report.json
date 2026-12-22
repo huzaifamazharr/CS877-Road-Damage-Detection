@@ -1,0 +1,62 @@
+{
+  "status": "COMPLETE",
+  "protocol_sha256": "f75ecb0e28e895a96a8014df26b092c1c3eae1c08dce0876ab53ef403d14bd62",
+  "primary_experiment": "25 epochs, 3 seeds, completed held-out evaluation unchanged",
+  "analysis": "exploratory validation-only, one seed per model, fresh training",
+  "limitation": "Epoch budget changes cosine horizon and mosaic-off timing; not a pure extra-update effect. No estimate of seed variation at 50 epochs.",
+  "test_evaluations_phase08": 0,
+  "comparison": [
+    {
+      "variant": "baseline",
+      "seed": 0,
+      "epochs_25": 25,
+      "epochs_50": 50,
+      "minutes_25": 31.30002609411666,
+      "minutes_50": 61.87500299598334,
+      "original_archive_sha256": "aa70da18a73f9491a1f2a26cec1fe4a1da4aaa77903f4527a693eaa52313fa5f",
+      "best50_sha256": "cdcc8e8538dc3f586c5a57de8f8e69ab8ab5fedb281e0a2dba3814f64ec6b225",
+      "successful_optimizer_steps_50": 13149,
+      "precision_25_pct": 47.83507457160966,
+      "precision_50_pct": 49.96747890125184,
+      "precision_delta_pp": 2.132404329642179,
+      "recall_25_pct": 39.23172064637749,
+      "recall_50_pct": 45.056861684779825,
+      "recall_delta_pp": 5.825141038402338,
+      "mAP50_25_pct": 39.58187728593114,
+      "mAP50_50_pct": 45.46004035335975,
+      "mAP50_delta_pp": 5.878163067428605,
+      "mAP50_95_25_pct": 17.120531355969582,
+      "mAP50_95_50_pct": 20.66587301571649,
+      "mAP50_95_delta_pp": 3.545341659746906
+    },
+    {
+      "variant": "custom",
+      "seed": 0,
+      "epochs_25": 25,
+      "epochs_50": 50,
+      "minutes_25": 33.650839507333345,
+      "minutes_50": 66.8339708721,
+      "original_archive_sha256": "fd1eed82b8e41149b1feae13beff78f13c7b57d786bb29263371775b0f02d8a0",
+      "best50_sha256": "4b0da24a68f90c0c0a93a951854e3fea390bcdb729c21c543e374cf474cf0300",
+      "successful_optimizer_steps_50": 13148,
+      "precision_25_pct": 48.09723481231939,
+      "precision_50_pct": 51.39024769070293,
+      "precision_delta_pp": 3.293012878383539,
+      "recall_25_pct": 39.093160447144264,
+      "recall_50_pct": 45.6442039701438,
+      "recall_delta_pp": 6.551043522999533,
+      "mAP50_25_pct": 40.455099939194895,
+      "mAP50_50_pct": 46.66125593689699,
+      "mAP50_delta_pp": 6.206155997702101,
+      "mAP50_95_25_pct": 18.022158334232913,
+      "mAP50_95_50_pct": 21.91249984847371,
+      "mAP50_95_delta_pp": 3.8903415142408
+    }
+  ],
+  "custom_minus_baseline_50_pp": {
+    "precision": 1.4227687894510908,
+    "recall": 0.5873422853639738,
+    "mAP50": 1.2012155835372411,
+    "mAP50_95": 1.2466268327572223
+  }
+}

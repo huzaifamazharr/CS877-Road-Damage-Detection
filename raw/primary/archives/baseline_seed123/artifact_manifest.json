@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "run": "baseline_seed123",
+  "protocol_sha256": "af8b999df7292c976afbc714e8ead4c9e1dc2382b2b3a53079b51007133c5d06",
+  "files_sha256": {
+    "protocol.json": "af8b999df7292c976afbc714e8ead4c9e1dc2382b2b3a53079b51007133c5d06",
+    "train_val_only.yaml": "9d4d887042e895cc2e4a7a07ce7b2743639b10244061cffd5a275c31279755b1",
+    "gpu_runtime.json": "3d84e6cc7f61f183b2035a9ceb2575c711bc9358e04eb0587378c6955e7370d3",
+    "model/cs877_custom.py": "bffde35c91f2ef0ba9d1c896ed015be787fb30ab5d96536ef4a1a9b241caf0f2",
+    "model/yolov8n_cs877_baseline.yaml": "f0d46490b5f209f74b9d3863d1e0f08986559c4dba656f84b01e8e16e4d13110",
+    "dataset_manifest.csv": "5315b5fa2bccdbbbaf2f124c1b5b2d15bf9cb01cc2bf48e20616bf53c9fb24d8",
+    "run/args.yaml": "89a2f73c7484f286cdae38fe1b9048d7c4a8f3512f36f2e9d664e1c7d9149a5f",
+    "run/results.csv": "8c2b7d6c6c792c162ada661da433069d9b59820af43a271799922818f439338f",
+    "run/training_audit.json": "94a3479a99f563ed18fb8a4c8dab95820b12c4d8b12691e4d924983a54e1cd54",
+    "run/weights/best.pt": "64c321450b4b9a74d7bae534247c9a0daabba2dffd634cffa29bd4baf030d507",
+    "run/weights/last.pt": "1c55fd355f04ce3a8492cd3c838727709403638b8f0d01698f998ce3864fd37f"
+  }
+}

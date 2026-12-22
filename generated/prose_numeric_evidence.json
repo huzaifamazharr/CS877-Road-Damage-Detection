@@ -1,0 +1,322 @@
+{
+  "dataset_audit": {
+    "status": "PASS",
+    "images_per_split": {
+      "test": 2400,
+      "val": 1200,
+      "train": 8400
+    },
+    "country_split_counts": {
+      "Japan": {
+        "test": 800,
+        "val": 400,
+        "train": 2800
+      },
+      "India": {
+        "test": 600,
+        "val": 300,
+        "train": 2100
+      },
+      "Czech": {
+        "test": 300,
+        "val": 150,
+        "train": 1050
+      },
+      "United_States": {
+        "test": 400,
+        "val": 200,
+        "train": 1400
+      },
+      "China_MotorBike": {
+        "test": 300,
+        "val": 150,
+        "train": 1050
+      }
+    },
+    "class_boxes_by_split": {
+      "test": {
+        "1": 780,
+        "2": 917,
+        "3": 575,
+        "0": 1552
+      },
+      "val": {
+        "2": 455,
+        "0": 809,
+        "3": 298,
+        "1": 426
+      },
+      "train": {
+        "2": 3228,
+        "1": 3031,
+        "3": 1922,
+        "0": 5459
+      }
+    },
+    "original_empty_negative_images": {
+      "test": 558,
+      "val": 298,
+      "train": 2128
+    },
+    "rejected_candidate_count": 90,
+    "rejected_reasons_sample": [
+      {
+        "split": "val",
+        "country": "India",
+        "stem": "India_002006",
+        "reason": "Cross-split dHash <=3 candidate ('India_005893', 'test')"
+      },
+      {
+        "split": "val",
+        "country": "India",
+        "stem": "India_008053",
+        "reason": "Cross-split dHash <=3 candidate ('India_009124', 'test')"
+      },
+      {
+        "split": "val",
+        "country": "India",
+        "stem": "India_004025",
+        "reason": "Cross-split dHash <=3 candidate ('India_009124', 'test')"
+      },
+      {
+        "split": "val",
+        "country": "India",
+        "stem": "India_008582",
+        "reason": "Cross-split dHash <=3 candidate ('India_008333', 'test')"
+      },
+      {
+        "split": "val",
+        "country": "China_MotorBike",
+        "stem": "China_MotorBike_000158",
+        "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_000734', 'test')"
+      },
+      {
+        "split": "val",
+        "country": "China_MotorBike",
+        "stem": "China_MotorBike_000193",
+        "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_001864', 'test')"
+      },
+      {
+        "split": "val",
+        "country": "China_MotorBike",
+        "stem": "China_MotorBike_000038",
+        "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_000059', 'test')"
+      },
+      {
+        "split": "val",
+        "country": "China_MotorBike",
+        "stem": "China_MotorBike_000179",
+        "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_000724', 'test')"
+      },
+      {
+        "split": "val",
+        "country": "China_MotorBike",
+        "stem": "China_MotorBike_001438",
+        "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_000084', 'test')"
+      },
+      {
+        "split": "val",
+        "country": "China_MotorBike",
+        "stem": "China_MotorBike_000222",
+        "reason": "Cross-split dHash <=3 candidate ('China_MotorBike_000387', 'test')"
+      }
+    ],
+    "exact_byte_duplicate_images_in_final": 0,
+    "cross_split_dhash_distance_le_3_in_final": 0,
+    "filename_blocks_across_splits": 0,
+    "removed_non_target_boxes": 2852,
+    "limitations": [
+      "dHash distance <=3 screening is approximate, not proof of scene-level independence.",
+      "Filename blocks are only a proxy for related scenes.",
+      "Semantic annotation quality is imperfect; no manual relabeling."
+    ]
+  },
+  "training_protocol": {
+    "common_training_args": {
+      "amp": true,
+      "batch": 32,
+      "cache": false,
+      "channels_last": false,
+      "close_mosaic": 10,
+      "compile": false,
+      "cos_lr": true,
+      "data": "/kaggle/working/CS877_Phase06_Matched25/train_val_only.yaml",
+      "degrees": 5.0,
+      "deterministic": true,
+      "device": 0,
+      "epochs": 25,
+      "exist_ok": false,
+      "fliplr": 0.5,
+      "flipud": 0.0,
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "imgsz": 640,
+      "lr0": 0.01,
+      "lrf": 0.01,
+      "mixup": 0.0,
+      "mode": "train",
+      "model": "/kaggle/working/CS877_Phase03_Models/yolov8n_cs877_baseline.yaml",
+      "momentum": 0.937,
+      "mosaic": 1.0,
+      "multi_scale": 0.0,
+      "nbs": 32,
+      "optimizer": "SGD",
+      "patience": 0,
+      "plots": false,
+      "pretrained": false,
+      "resume": false,
+      "save": true,
+      "save_period": -1,
+      "scale": 0.5,
+      "split": "val",
+      "task": "detect",
+      "translate": 0.1,
+      "val": true,
+      "warmup_bias_lr": 0.1,
+      "warmup_epochs": 3.0,
+      "warmup_momentum": 0.8,
+      "weight_decay": 0.0005,
+      "workers": 2
+    },
+    "custom_module_sha256": "bffde35c91f2ef0ba9d1c896ed015be787fb30ab5d96536ef4a1a9b241caf0f2",
+    "dataset_counts": {
+      "test_held_out": 2400,
+      "train": 8400,
+      "val": 1200
+    },
+    "dataset_manifest_sha256": "5315b5fa2bccdbbbaf2f124c1b5b2d15bf9cb01cc2bf48e20616bf53c9fb24d8",
+    "experiment": "CS877_Matched25",
+    "gpu": "Tesla T4",
+    "initial_amp_scale": 128.0,
+    "initialization": "random_from_yaml_both_models",
+    "seeds": [
+      0,
+      42,
+      123
+    ],
+    "test_evaluation": "only_after_all_six_runs_complete",
+    "torch": "2.11.0+cu130",
+    "ultralytics": "8.4.219",
+    "validation_selection": "framework_mAP50-95",
+    "variants": {
+      "baseline": 3011628,
+      "custom": 2559060
+    }
+  },
+  "validation": {
+    "baseline": {
+      "metrics/precision(B)": {
+        "mean_pct": 46.869104107017996,
+        "sample_sd_pp": 1.0612753903666348
+      },
+      "metrics/recall(B)": {
+        "mean_pct": 39.024755806826654,
+        "sample_sd_pp": 0.9531159931145196
+      },
+      "metrics/mAP50(B)": {
+        "mean_pct": 38.91712502669702,
+        "sample_sd_pp": 0.6063599634138412
+      },
+      "metrics/mAP50-95(B)": {
+        "mean_pct": 16.811439345900233,
+        "sample_sd_pp": 0.30422105662109944
+      }
+    },
+    "custom": {
+      "metrics/precision(B)": {
+        "mean_pct": 48.23048328691281,
+        "sample_sd_pp": 0.3588120167696247
+      },
+      "metrics/recall(B)": {
+        "mean_pct": 39.778092952572514,
+        "sample_sd_pp": 0.6034284420415447
+      },
+      "metrics/mAP50(B)": {
+        "mean_pct": 40.688270982221056,
+        "sample_sd_pp": 0.32272526669878393
+      },
+      "metrics/mAP50-95(B)": {
+        "mean_pct": 18.07964033879227,
+        "sample_sd_pp": 0.07512444835892616
+      }
+    }
+  },
+  "test_paired_mean_sd_pp": {
+    "Precision": {
+      "mean_pp": -0.021874451102493236,
+      "sample_sd_pp": 0.7905776346575003,
+      "seed_deltas_pp": [
+        -0.055081406521253484,
+        -0.7953253829147044,
+        0.7847834361284782
+      ]
+    },
+    "Recall": {
+      "mean_pp": 1.1606875265528107,
+      "sample_sd_pp": 0.7395940938528587,
+      "seed_deltas_pp": [
+        0.3959498433212971,
+        1.21384271330853,
+        1.8722700230286051
+      ]
+    },
+    "mAP50": {
+      "mean_pp": 0.9962092228959752,
+      "sample_sd_pp": 1.0497819111450755,
+      "seed_deltas_pp": [
+        0.06657757524229879,
+        0.7873182776252037,
+        2.134731815820423
+      ]
+    },
+    "mAP50\u201395": {
+      "mean_pp": 0.9073097118967404,
+      "sample_sd_pp": 0.2371824909295553,
+      "seed_deltas_pp": [
+        0.731598473818643,
+        0.8132320887469433,
+        1.1770985731246348
+      ]
+    }
+  },
+  "primary_elapsed_hours": 3.2423726428244453,
+  "longer_budget": {
+    "baseline": {
+      "successful_steps": 13149,
+      "minutes_25": 31.30002609411666,
+      "minutes_50": 61.87500299598334,
+      "delta_validation_pp": {
+        "metrics/precision(B)": 2.132404329642179,
+        "metrics/recall(B)": 5.825141038402338,
+        "metrics/mAP50(B)": 5.878163067428605,
+        "metrics/mAP50-95(B)": 3.545341659746906
+      }
+    },
+    "custom": {
+      "successful_steps": 13148,
+      "minutes_25": 33.650839507333345,
+      "minutes_50": 66.8339708721,
+      "delta_validation_pp": {
+        "metrics/precision(B)": 3.293012878383539,
+        "metrics/recall(B)": 6.551043522999533,
+        "metrics/mAP50(B)": 6.206155997702101,
+        "metrics/mAP50-95(B)": 3.8903415142408
+      }
+    }
+  },
+  "relative_AP_gain_pct": {
+    "Precision": -0.0466829939777257,
+    "Recall": 2.888717793849504,
+    "mAP50": 2.534028794713831,
+    "mAP50\u201395": 5.449559415960499
+  },
+  "parameter_change_exact": -452568,
+  "longer_elapsed_hours": 2.1451495644680554,
+  "longer_custom_minus_baseline_pp": {
+    "metrics/precision(B)": 1.4227687894510899,
+    "metrics/recall(B)": 0.5873422853639731,
+    "metrics/mAP50(B)": 1.2012155835372462,
+    "metrics/mAP50-95(B)": 1.246626832757225
+  }
+}

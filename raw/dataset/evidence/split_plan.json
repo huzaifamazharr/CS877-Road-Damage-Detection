@@ -1,0 +1,104 @@
+{
+  "seed": 2026,
+  "block_size": 50,
+  "quota": {
+    "Japan": {
+      "train": 2800,
+      "val": 400,
+      "test": 800
+    },
+    "India": {
+      "train": 2100,
+      "val": 300,
+      "test": 600
+    },
+    "Czech": {
+      "train": 1050,
+      "val": 150,
+      "test": 300
+    },
+    "United_States": {
+      "train": 1400,
+      "val": 200,
+      "test": 400
+    },
+    "China_MotorBike": {
+      "train": 1050,
+      "val": 150,
+      "test": 300
+    }
+  },
+  "capacity": {
+    "Japan": {
+      "train": 6085,
+      "val": 861,
+      "test": 1741
+    },
+    "India": {
+      "train": 4996,
+      "val": 714,
+      "test": 1428
+    },
+    "Czech": {
+      "train": 1991,
+      "val": 264,
+      "test": 572
+    },
+    "United_States": {
+      "train": 3354,
+      "val": 499,
+      "test": 949
+    },
+    "China_MotorBike": {
+      "train": 1353,
+      "val": 193,
+      "test": 387
+    }
+  },
+  "raw_to_new": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "4": 3
+  },
+  "names": {
+    "0": "D00_Longitudinal",
+    "1": "D10_Transverse",
+    "2": "D20_Alligator",
+    "3": "D40_Pothole"
+  },
+  "excluded": {
+    "unselected_country_or_camera": 10562,
+    "only_non_target_ID3": 2415,
+    "reviewed_image_reserved_out": 20,
+    "invalid_missing_or_unreadable_label": 1
+  },
+  "reviewed_excluded_count": 20,
+  "split_counts_planned": {
+    "train": 8400,
+    "val": 1200,
+    "test": 2400
+  },
+  "planned_class_boxes": {
+    "train": {
+      "2": 3221,
+      "1": 3023,
+      "3": 1915,
+      "0": 5473
+    },
+    "val": {
+      "2": 457,
+      "0": 805,
+      "3": 294,
+      "1": 425
+    },
+    "test": {
+      "1": 780,
+      "2": 917,
+      "3": 575,
+      "0": 1552
+    }
+  },
+  "grouping_limitation": "Consecutive filename blocks are a proxy, not verified scene/route IDs.",
+  "non_target_policy": "Exclude raw ID3-only images; remove ID3 boxes from mixed images; retain original empty negative images."
+}

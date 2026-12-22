@@ -1,0 +1,6 @@
+predicted / true,D00_Longitudinal,D10_Transverse,D20_Alligator,D40_Pothole,background
+D00_Longitudinal,1390,23,48,16,102636
+D10_Transverse,23,704,21,3,59517
+D20_Alligator,57,10,801,39,64116
+D40_Pothole,15,6,19,439,60932
+background,67,37,28,78,0

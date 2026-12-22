@@ -1,0 +1,320 @@
+[
+  {
+    "index": 0,
+    "from": -1,
+    "type": "Conv",
+    "parameters": 464,
+    "output_shape": [
+      2,
+      16,
+      128,
+      128
+    ]
+  },
+  {
+    "index": 1,
+    "from": -1,
+    "type": "Conv",
+    "parameters": 4672,
+    "output_shape": [
+      2,
+      32,
+      64,
+      64
+    ]
+  },
+  {
+    "index": 2,
+    "from": -1,
+    "type": "C2f",
+    "parameters": 7360,
+    "output_shape": [
+      2,
+      32,
+      64,
+      64
+    ]
+  },
+  {
+    "index": 3,
+    "from": -1,
+    "type": "Conv",
+    "parameters": 18560,
+    "output_shape": [
+      2,
+      64,
+      32,
+      32
+    ]
+  },
+  {
+    "index": 4,
+    "from": -1,
+    "type": "C2f",
+    "parameters": 49664,
+    "output_shape": [
+      2,
+      64,
+      32,
+      32
+    ]
+  },
+  {
+    "index": 5,
+    "from": -1,
+    "type": "Conv",
+    "parameters": 73984,
+    "output_shape": [
+      2,
+      128,
+      16,
+      16
+    ]
+  },
+  {
+    "index": 6,
+    "from": -1,
+    "type": "C2f",
+    "parameters": 197632,
+    "output_shape": [
+      2,
+      128,
+      16,
+      16
+    ]
+  },
+  {
+    "index": 7,
+    "from": -1,
+    "type": "Conv",
+    "parameters": 295424,
+    "output_shape": [
+      2,
+      256,
+      8,
+      8
+    ]
+  },
+  {
+    "index": 8,
+    "from": -1,
+    "type": "C2f",
+    "parameters": 460288,
+    "output_shape": [
+      2,
+      256,
+      8,
+      8
+    ]
+  },
+  {
+    "index": 9,
+    "from": -1,
+    "type": "SPPF",
+    "parameters": 164608,
+    "output_shape": [
+      2,
+      256,
+      8,
+      8
+    ]
+  },
+  {
+    "index": 10,
+    "from": -1,
+    "type": "Upsample",
+    "parameters": 0,
+    "output_shape": [
+      2,
+      256,
+      16,
+      16
+    ]
+  },
+  {
+    "index": 11,
+    "from": [
+      -1,
+      6
+    ],
+    "type": "Concat",
+    "parameters": 0,
+    "output_shape": [
+      2,
+      384,
+      16,
+      16
+    ]
+  },
+  {
+    "index": 12,
+    "from": -1,
+    "type": "C2f",
+    "parameters": 148224,
+    "output_shape": [
+      2,
+      128,
+      16,
+      16
+    ]
+  },
+  {
+    "index": 13,
+    "from": -1,
+    "type": "Upsample",
+    "parameters": 0,
+    "output_shape": [
+      2,
+      128,
+      32,
+      32
+    ]
+  },
+  {
+    "index": 14,
+    "from": [
+      -1,
+      4
+    ],
+    "type": "Concat",
+    "parameters": 0,
+    "output_shape": [
+      2,
+      192,
+      32,
+      32
+    ]
+  },
+  {
+    "index": 15,
+    "from": -1,
+    "type": "C2f",
+    "parameters": 37248,
+    "output_shape": [
+      2,
+      64,
+      32,
+      32
+    ]
+  },
+  {
+    "index": 16,
+    "from": -1,
+    "type": "Conv",
+    "parameters": 36992,
+    "output_shape": [
+      2,
+      64,
+      16,
+      16
+    ]
+  },
+  {
+    "index": 17,
+    "from": [
+      -1,
+      12
+    ],
+    "type": "Concat",
+    "parameters": 0,
+    "output_shape": [
+      2,
+      192,
+      16,
+      16
+    ]
+  },
+  {
+    "index": 18,
+    "from": -1,
+    "type": "C2f",
+    "parameters": 123648,
+    "output_shape": [
+      2,
+      128,
+      16,
+      16
+    ]
+  },
+  {
+    "index": 19,
+    "from": -1,
+    "type": "Conv",
+    "parameters": 147712,
+    "output_shape": [
+      2,
+      128,
+      8,
+      8
+    ]
+  },
+  {
+    "index": 20,
+    "from": [
+      -1,
+      9
+    ],
+    "type": "Concat",
+    "parameters": 0,
+    "output_shape": [
+      2,
+      384,
+      8,
+      8
+    ]
+  },
+  {
+    "index": 21,
+    "from": -1,
+    "type": "C2f",
+    "parameters": 493056,
+    "output_shape": [
+      2,
+      256,
+      8,
+      8
+    ]
+  },
+  {
+    "index": 22,
+    "from": [
+      15,
+      18,
+      21
+    ],
+    "type": "Detect",
+    "parameters": 752092,
+    "output_shape": {
+      "boxes": [
+        2,
+        64,
+        1344
+      ],
+      "scores": [
+        2,
+        4,
+        1344
+      ],
+      "feature_maps": [
+        [
+          2,
+          64,
+          32,
+          32
+        ],
+        [
+          2,
+          128,
+          16,
+          16
+        ],
+        [
+          2,
+          256,
+          8,
+          8
+        ]
+      ]
+    }
+  }
+]

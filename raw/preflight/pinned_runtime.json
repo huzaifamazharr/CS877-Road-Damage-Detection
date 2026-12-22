@@ -1,0 +1,37 @@
+{
+  "ultralytics": "8.4.219",
+  "wheel_sha256": "523c449512daffd4cd7e64e9e7bd6e929bd6cd6e3c9b895d8b6d418339e449f1",
+  "protected_packages_before": {
+    "torch": "2.11.0+cpu",
+    "torchvision": "0.26.0+cpu",
+    "numpy": "2.1.3",
+    "pillow": "13.0.0",
+    "pyyaml": "6.0.3"
+  },
+  "protected_packages_after": {
+    "torch": "2.11.0+cpu",
+    "torchvision": "0.26.0+cpu",
+    "numpy": "2.1.3",
+    "pillow": "13.0.0",
+    "pyyaml": "6.0.3"
+  },
+  "protected_packages_unchanged": true,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "torch_runtime": "2.11.0+cpu",
+  "cuda_available": false,
+  "gpu_names": [],
+  "verified_source_sha256": {
+    "nn/tasks.py": "606f0fe80c7e3da78fa7370ef4ae4b1a884b63986ef3db06f800e2b3092f3a28",
+    "utils/loss.py": "f070719f22f408e9c3cae373fa0b1a5afd72d1837c7128f3ab434ae01b908d14",
+    "nn/modules/block.py": "cca26c2b295351ebdca179795e02e08cf4052dc71d9c2da9cb870080f2b8dc35",
+    "cfg/models/v8/yolov8.yaml": "405a3c302eb6096103a99af4d82c1d2d8b2bbff469a228c55aac944b2c19672a",
+    "models/yolo/detect/train.py": "d9cb26e19052b6a4c41287e4f17e6f2ece595d28f508574f677f0e04ef8b16d2"
+  },
+  "interfaces": {
+    "DetectionModel": "(self, cfg='yolo26n.yaml', ch=3, nc=None, verbose=True)",
+    "parse_model": "(d, ch, verbose=True)",
+    "BboxLoss.forward": "(self, pred_dist: 'torch.Tensor', pred_bboxes: 'torch.Tensor', anchor_points: 'torch.Tensor', target_bboxes: 'torch.Tensor', target_scores: 'torch.Tensor', target_scores_sum: 'torch.Tensor', fg_mask: 'torch.Tensor', imgsz: 'torch.Tensor', stride: 'torch.Tensor') -> 'tuple[torch.Tensor, torch.Tensor]'",
+    "v8DetectionLoss.__call__": "(self, preds: 'dict[str, torch.Tensor] | tuple[torch.Tensor, dict[str, torch.Tensor]]', batch: 'dict[str, torch.Tensor]') -> 'tuple[torch.Tensor, dict[str, torch.Tensor]]'",
+    "DetectionTrainer.get_model": "(self, cfg: 'str | dict | None' = None, weights: 'torch.nn.Module | None' = None, verbose: 'bool' = True)"
+  }
+}

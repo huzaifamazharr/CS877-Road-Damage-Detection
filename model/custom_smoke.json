@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "variant": "local_deformable_slim_neck_mpdiou_v1",
+  "replaced_layers": {
+    "4": "C2fDAttn",
+    "6": "C2fDAttn",
+    "8": "C2fDAttn",
+    "12": "VoVGSCSP",
+    "15": "VoVGSCSP",
+    "16": "GSConv",
+    "18": "VoVGSCSP",
+    "19": "GSConv",
+    "21": "VoVGSCSP"
+  },
+  "parameters": 2559060,
+  "trainable_parameters": 2559044,
+  "baseline_parameters": 3011628,
+  "strides": [
+    8.0,
+    16.0,
+    32.0
+  ],
+  "features": [
+    [
+      2,
+      64,
+      32,
+      32
+    ],
+    [
+      2,
+      128,
+      16,
+      16
+    ],
+    [
+      2,
+      256,
+      8,
+      8
+    ]
+  ],
+  "inference_shape": [
+    2,
+    8,
+    1344
+  ],
+  "mpdiou_loss_cases": [
+    0.0,
+    1.0399999618530273,
+    0.7599999904632568
+  ],
+  "stock_dfl_equals_custom_dfl": true,
+  "positive_mixed_batch_loss": {
+    "box_loss": 3.942772626876831,
+    "cls_loss": 4.55239725112915,
+    "dfl_loss": 4.169897556304932
+  },
+  "negative_only_batch_loss": {
+    "box_loss": 0.0,
+    "cls_loss": 2.7124767303466797,
+    "dfl_loss": 0.0
+  },
+  "attention_gradients": [
+    {
+      "offset_grad_abs_sum": 95.91993713378906,
+      "weight_grad_abs_sum": 14.750789642333984
+    },
+    {
+      "offset_grad_abs_sum": 140.89556884765625,
+      "weight_grad_abs_sum": 23.676090240478516
+    },
+    {
+      "offset_grad_abs_sum": 128.2900848388672,
+      "weight_grad_abs_sum": 22.165266036987305
+    }
+  ],
+  "stock_criterion_unchanged": true,
+  "optimizer_steps": 0,
+  "module_sha256": "bffde35c91f2ef0ba9d1c896ed015be787fb30ab5d96536ef4a1a9b241caf0f2",
+  "parameter_change_percent": -15.027353975989065
+}

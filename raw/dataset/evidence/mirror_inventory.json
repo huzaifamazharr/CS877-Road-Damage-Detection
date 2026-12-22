@@ -1,0 +1,53 @@
+{
+  "acquisition_attempt_1": "All five official country URLs returned HTTP 403.",
+  "acquisition_attempt_2": "Kaggle-hosted third-party YOLO-format dataset candidate.",
+  "source_url": "https://www.kaggle.com/datasets/aliabdelmenam/rdd-2022",
+  "mounted_path": "/kaggle/input/datasets/aliabdelmenam/rdd-2022",
+  "recorded_utc": "2026-12-21T09:59:56.574476+00:00",
+  "image_counts_by_source_split": {
+    "val": 5758,
+    "train": 26869,
+    "test": 5758
+  },
+  "label_text_counts_by_source_split": {
+    "val": 5758,
+    "train": 26869,
+    "test": 5758
+  },
+  "filename_prefix_counts": {
+    "Japan": 10506,
+    "Norway": 8161,
+    "India": 7706,
+    "United_States": 4805,
+    "Czech": 2829,
+    "China_Drone": 2401,
+    "China_MotorBike": 1977
+  },
+  "distinct_filename_prefixes": 7,
+  "sample_image_paths": {
+    "val": [
+      "RDD_SPLIT/val/images/China_Drone_000000.jpg",
+      "RDD_SPLIT/val/images/China_Drone_000004.jpg",
+      "RDD_SPLIT/val/images/China_Drone_000006.jpg",
+      "RDD_SPLIT/val/images/China_Drone_000007.jpg",
+      "RDD_SPLIT/val/images/China_Drone_000013.jpg"
+    ],
+    "train": [
+      "RDD_SPLIT/train/images/China_Drone_000001.jpg",
+      "RDD_SPLIT/train/images/China_Drone_000002.jpg",
+      "RDD_SPLIT/train/images/China_Drone_000003.jpg",
+      "RDD_SPLIT/train/images/China_Drone_000005.jpg",
+      "RDD_SPLIT/train/images/China_Drone_000009.jpg"
+    ],
+    "test": [
+      "RDD_SPLIT/test/images/China_Drone_000008.jpg",
+      "RDD_SPLIT/test/images/China_Drone_000017.jpg",
+      "RDD_SPLIT/test/images/China_Drone_000040.jpg",
+      "RDD_SPLIT/test/images/China_Drone_000052.jpg",
+      "RDD_SPLIT/test/images/China_Drone_000053.jpg"
+    ]
+  },
+  "yaml_metadata": [],
+  "total_images": 38385,
+  "total_label_files": 38385
+}

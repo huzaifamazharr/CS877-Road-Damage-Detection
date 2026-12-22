@@ -1,0 +1,92 @@
+{
+  "box_counts": [
+    1552,
+    780,
+    917,
+    575
+  ],
+  "checkpoint_sha256": "aa4fd4808c17529b6593dd7f933457722d2079ab6b1774effac14c7763985840",
+  "evaluation_elapsed_seconds": 19.4916081450001,
+  "evaluation_protocol_sha256": "9eba57194808d87a55077ae2c4038d9d10a327b0ed4431de0198f5403fc8999e",
+  "files_sha256": {
+    "BoxF1_curve.png": "c27a9e8e689daaf0ff65ad1ee4597e88042462b11a573a706cabc226228541cc",
+    "BoxPR_curve.png": "ca0354eac079ff265c9f25688ce61b1ba751c23aefd267833e6061fc584182eb",
+    "BoxP_curve.png": "d3a591f75ef04124d329fc62365dcdb7ef4a4568076cc7c4a54f5ac796ae2d35",
+    "BoxR_curve.png": "3929c7e238d01e63f9068ba02842f29dc99081e8df3f9b6019bee6bcead73c3c",
+    "confusion_matrix.png": "5ad8a9a0395b0ed2064b9a448794ee3c4879c8a0406de3bd24113bd30e4ae3f0",
+    "confusion_matrix_counts.csv": "1cb81a57cfed16735818822b75bc9b45f75a02452aa2dcb87854e2fdd911c013",
+    "confusion_matrix_normalized.png": "3676b8234e0b48c37a7aa32d6a5c37a2036a81898622ba276b99b34b9d1542ed",
+    "per_class.csv": "467153c80d4f857e374eab772481988111f7e9ad4965bb5dd5cd6dfb75ea482a",
+    "raw_matched_detections.npz": "3b921bee38c729ec2cbf5cb8ec3abc47afc84f905414db44c94c0faa2052376e",
+    "val_batch0_labels.jpg": "f1f1539ab815c5dc6118ef0b99cc88909f7bd9c95479de3b8b139d1cfb8a50c9",
+    "val_batch0_pred.jpg": "0cc0db50180c9deb7c0443e9768110a5b9625066602e076cae44a1f4278f1cac",
+    "val_batch1_labels.jpg": "404dc9570027fc4a6d81f89fb9cb1c215fdb2f32235e73c88860ed7e729d3817",
+    "val_batch1_pred.jpg": "3b67c91defbc3f920a63c2dc4b9c98f631970e4f1d9c79b5922cd1d61ddec733",
+    "val_batch2_labels.jpg": "0c78c9ac1802ec3d3269d5cd1b75af5eadc5d5cf11fb1e3d39eceaff1e34d537",
+    "val_batch2_pred.jpg": "affc4fa141b76a852fd36831beef8c39eccff06ade22bf99025f2b83bc5153be"
+  },
+  "framework_speed_ms_per_image": {
+    "inference": 2.767162905000191,
+    "loss": 0.00022408916682555477,
+    "postprocess": 0.892994084166882,
+    "preprocess": 0.8839174962497509
+  },
+  "images": 2400,
+  "instances": 3824,
+  "metrics": {
+    "metrics/mAP50(B)": 0.40970859603152493,
+    "metrics/mAP50-95(B)": 0.17673781838669922,
+    "metrics/precision(B)": 0.48027590499202316,
+    "metrics/recall(B)": 0.4145751871479018
+  },
+  "missing_optional_sample_plots": [],
+  "parameters": 2559060,
+  "peak_allocated_gib": 0.9748196601867676,
+  "peak_reserved_gib": 1.408203125,
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "D00_Longitudinal",
+      "images": 988,
+      "instances": 1552,
+      "metrics/mAP50(B)": 0.4716435289381412,
+      "metrics/mAP50-95(B)": 0.2151853615789955,
+      "metrics/precision(B)": 0.516652064560891,
+      "metrics/recall(B)": 0.48210839705685066
+    },
+    {
+      "class_id": 1,
+      "class_name": "D10_Transverse",
+      "images": 535,
+      "instances": 780,
+      "metrics/mAP50(B)": 0.39908677127107933,
+      "metrics/mAP50-95(B)": 0.15390983460789612,
+      "metrics/precision(B)": 0.45152705086727096,
+      "metrics/recall(B)": 0.4411745078411745
+    },
+    {
+      "class_id": 2,
+      "class_name": "D20_Alligator",
+      "images": 729,
+      "instances": 917,
+      "metrics/mAP50(B)": 0.5546755847645503,
+      "metrics/mAP50-95(B)": 0.26536613703081785,
+      "metrics/precision(B)": 0.5629086234493684,
+      "metrics/recall(B)": 0.5280613219544517
+    },
+    {
+      "class_id": 3,
+      "class_name": "D40_Pothole",
+      "images": 330,
+      "instances": 575,
+      "metrics/mAP50(B)": 0.21342849915232903,
+      "metrics/mAP50-95(B)": 0.07248994032908745,
+      "metrics/precision(B)": 0.39001588109056234,
+      "metrics/recall(B)": 0.20695652173913043
+    }
+  ],
+  "run": "custom_seed123",
+  "seed": 123,
+  "status": "COMPLETE",
+  "variant": "custom"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "model": "standard YOLOv8n",
+  "scale": "n",
+  "nc": 4,
+  "class_names": {
+    "0": "D00_Longitudinal",
+    "1": "D10_Transverse",
+    "2": "D20_Alligator",
+    "3": "D40_Pothole"
+  },
+  "initialization": "random; no pretrained checkpoint loaded",
+  "parameters": 3011628,
+  "trainable_parameters": 3011612,
+  "strides": [
+    8.0,
+    16.0,
+    32.0
+  ],
+  "criterion": "v8DetectionLoss",
+  "box_loss": "BboxLoss",
+  "synthetic_image_shape": [
+    2,
+    3,
+    256,
+    256
+  ],
+  "synthetic_targets": 2,
+  "synthetic_negative_images": 1,
+  "synthetic_total_loss": 25.506322860717773,
+  "synthetic_loss_items": {
+    "box_loss": 3.6884422302246094,
+    "cls_loss": 4.685585021972656,
+    "dfl_loss": 4.379134178161621
+  },
+  "gradient_tensors_with_nonzero_values": 167,
+  "optimizer_steps": 0,
+  "manifest_sha256": "5315b5fa2bccdbbbaf2f124c1b5b2d15bf9cb01cc2bf48e20616bf53c9fb24d8"
+}

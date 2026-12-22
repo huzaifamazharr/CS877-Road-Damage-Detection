@@ -1,0 +1,229 @@
+{
+  "source": "/kaggle/input/datasets/aliabdelmenam/rdd-2022/RDD_SPLIT",
+  "raw_class_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stats": {
+    "images": 38385,
+    "empty_labels": 11724,
+    "invalid_label_images": 1,
+    "invalid_label_rows": 1,
+    "orphan_labels": 0,
+    "duplicate_image_stems": 0
+  },
+  "country_image_counts": {
+    "China_Drone": 2401,
+    "China_MotorBike": 1977,
+    "Czech": 2829,
+    "India": 7706,
+    "Japan": 10506,
+    "Norway": 8161,
+    "United_States": 4805
+  },
+  "raw_boxes_per_country": {
+    "Japan": {
+      "0": 4049,
+      "1": 3979,
+      "2": 6199,
+      "3": 8284,
+      "4": 2243
+    },
+    "India": {
+      "0": 1555,
+      "1": 68,
+      "2": 2021,
+      "3": 1372,
+      "4": 3187
+    },
+    "Czech": {
+      "0": 988,
+      "1": 399,
+      "2": 161,
+      "3": 0,
+      "4": 197
+    },
+    "Norway": {
+      "0": 8570,
+      "1": 1730,
+      "2": 468,
+      "3": 0,
+      "4": 461
+    },
+    "United_States": {
+      "0": 6750,
+      "1": 3295,
+      "2": 834,
+      "3": 0,
+      "4": 135
+    },
+    "China_MotorBike": {
+      "0": 2678,
+      "1": 1096,
+      "2": 641,
+      "3": 277,
+      "4": 235
+    },
+    "China_Drone": {
+      "0": 1426,
+      "1": 1263,
+      "2": 293,
+      "3": 772,
+      "4": 86
+    },
+    "UNKNOWN": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    }
+  },
+  "valid_boxes_per_country": {
+    "Japan": {
+      "0": 4049,
+      "1": 3979,
+      "2": 6198,
+      "3": 8284,
+      "4": 2243
+    },
+    "India": {
+      "0": 1555,
+      "1": 68,
+      "2": 2021,
+      "3": 1372,
+      "4": 3187
+    },
+    "Czech": {
+      "0": 988,
+      "1": 399,
+      "2": 161,
+      "3": 0,
+      "4": 197
+    },
+    "Norway": {
+      "0": 8570,
+      "1": 1730,
+      "2": 468,
+      "3": 0,
+      "4": 461
+    },
+    "United_States": {
+      "0": 6750,
+      "1": 3295,
+      "2": 834,
+      "3": 0,
+      "4": 135
+    },
+    "China_MotorBike": {
+      "0": 2678,
+      "1": 1096,
+      "2": 641,
+      "3": 277,
+      "4": 235
+    },
+    "China_Drone": {
+      "0": 1426,
+      "1": 1263,
+      "2": 293,
+      "3": 772,
+      "4": 86
+    },
+    "UNKNOWN": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    }
+  },
+  "published_reference_box_counts": {
+    "Japan": {
+      "D00": 4049,
+      "D10": 3979,
+      "D20": 6199,
+      "D40": 2243
+    },
+    "India": {
+      "D00": 1555,
+      "D10": 68,
+      "D20": 2021,
+      "D40": 3187
+    },
+    "Czech": {
+      "D00": 988,
+      "D10": 399,
+      "D20": 161,
+      "D40": 197
+    },
+    "Norway": {
+      "D00": 8570,
+      "D10": 1730,
+      "D20": 468,
+      "D40": 461
+    },
+    "United_States": {
+      "D00": 6750,
+      "D10": 3295,
+      "D20": 834,
+      "D40": 135
+    },
+    "China_MotorBike": {
+      "D00": 2678,
+      "D10": 1096,
+      "D20": 641,
+      "D40": 235
+    },
+    "China_Drone": {
+      "D00": 1426,
+      "D10": 1263,
+      "D20": 293,
+      "D40": 86
+    }
+  },
+  "top_candidate_mappings": [
+    {
+      "code_to_raw_id": {
+        "D00": 0,
+        "D10": 1,
+        "D20": 2,
+        "D40": 4
+      },
+      "unused_raw_ids": [
+        3
+      ],
+      "absolute_box_count_error": 0,
+      "error_pct_of_reference_total": 0.0
+    },
+    {
+      "code_to_raw_id": {
+        "D00": 0,
+        "D10": 1,
+        "D20": 3,
+        "D40": 4
+      },
+      "unused_raw_ids": [
+        2
+      ],
+      "absolute_box_count_error": 5040,
+      "error_pct_of_reference_total": 9.1625
+    },
+    {
+      "code_to_raw_id": {
+        "D00": 0,
+        "D10": 1,
+        "D20": 2,
+        "D40": 3
+      },
+      "unused_raw_ids": [
+        4
+      ],
+      "absolute_box_count_error": 9377,
+      "error_pct_of_reference_total": 17.0469
+    }
+  ],
+  "status": "Candidate mapping only; visual spot-check required."
+}

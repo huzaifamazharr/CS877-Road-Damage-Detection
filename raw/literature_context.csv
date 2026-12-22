@@ -1,0 +1,7 @@
+study,variant,base_architecture,AP50_pct,AP50_95_pct,source_locator,doi,protocol
+Jiang (2024),Baseline,YOLOv8n,61.8,32.3,Table 1,10.1007/s42452-024-06129-0,"Reported 4171-image test; 7:1:2; exact schedule ambiguous"
+Jiang (2024),Modified,YOLOv8n,65.7,34.8,Table 1,10.1007/s42452-024-06129-0,"Reported 4171-image test; 7:1:2; exact schedule ambiguous"
+Zeng and Zhong (2024),Baseline,YOLOv8n,69.2,38.0,Table 7,10.1038/s41598-024-62933-z,"10000-image subset; 8000 train/2000 validation"
+Zeng and Zhong (2024),YOLOv8-PD,YOLOv8n,70.6,39.5,Table 7,10.1038/s41598-024-62933-z,"10000-image subset; 8000 train/2000 validation"
+Cui et al. (2025),Baseline,YOLOv8s,86.5,56.5,Table 8,10.3390/app15137014,"4373 China-camera images; 5 classes; 7:2:1"
+Cui et al. (2025),ACD-YOLOv8,YOLOv8s,87.4,58.1,Table 8,10.3390/app15137014,"4373 China-camera images; 5 classes; 7:2:1"
