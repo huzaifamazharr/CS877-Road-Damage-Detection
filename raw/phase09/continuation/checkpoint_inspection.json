@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checkpoint_sha256": "4b0da24a68f90c0c0a93a951854e3fea390bcdb729c21c543e374cf474cf0300",
+  "model_class": "CustomDetectionModel",
+  "parameters": 2559060,
+  "custom_layers": {
+    "4": "C2fDAttn",
+    "6": "C2fDAttn",
+    "8": "C2fDAttn",
+    "12": "VoVGSCSP",
+    "15": "VoVGSCSP",
+    "16": "GSConv",
+    "18": "VoVGSCSP",
+    "19": "GSConv",
+    "21": "VoVGSCSP"
+  },
+  "checkpoint_epoch": -1,
+  "optimizer_state_available": false,
+  "custom_trainers": {
+    "CustomDetectionTrainer": "(self, cfg=None, weights=None, verbose=True)"
+  },
+  "ultralytics": "8.4.219",
+  "torch": "2.11.0+cu130",
+  "gpu": "Tesla T4",
+  "training_started": false
+}

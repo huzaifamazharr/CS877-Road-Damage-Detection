@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "validation_images": 1200,
+  "seed": 0,
+  "training_performed": false,
+  "test_evaluations": 0,
+  "checkpoint_sha256": {
+    "original": "4b0da24a68f90c0c0a93a951854e3fea390bcdb729c21c543e374cf474cf0300",
+    "finetuned": "6a04e5e0439410668055ebfc775d2f4dd11ce67deeddad6e95199e5f0e15ca1f"
+  },
+  "evaluation_settings": {
+    "data": "/kaggle/working/CS877_Phase09_Continue50/train_val_only.yaml",
+    "split": "val",
+    "device": 0,
+    "imgsz": 640,
+    "batch": 64,
+    "rect": true,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "augment": false,
+    "plots": false,
+    "save_json": false,
+    "workers": 2,
+    "quantize": null,
+    "project": "/kaggle/working/CS877_Phase09_Continue50/paired_validation_20261224_010605",
+    "exist_ok": false
+  },
+  "metrics": {
+    "original_50ep": {
+      "precision": 0.5134793072046782,
+      "recall": 0.4509037197517247,
+      "mAP50": 0.46671592804510753,
+      "mAP50_95": 0.21916780981906844
+    },
+    "finetuned_50plus50ep": {
+      "precision": 0.5553922159501344,
+      "recall": 0.46903227923369395,
+      "mAP50": 0.49048345623080125,
+      "mAP50_95": 0.2358105304571218
+    }
+  },
+  "improvement_percentage_points": {
+    "precision": 4.191290874545629,
+    "recall": 1.812855948196919,
+    "mAP50": 2.376752818569372,
+    "mAP50_95": 1.6642720638053383
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "continuation_protocol.json": "98bd684993ceb55fef765e3b8af16fe2f40f08a5e17d58caae75222d355aeff8",
+  "epoch_audit.jsonl": "2824b532c91ebf657e2b2324465440ffccd9f7c1f98ca1168ed0f5e35d9f00de",
+  "train_val_only.yaml": "9d4d887042e895cc2e4a7a07ce7b2743639b10244061cffd5a275c31279755b1",
+  "recovery_report.json": "cfb569ce46d1c8155cd6d2a4efcb50be334bd83d3ce277a8b75e70608f95c144",
+  "checkpoint_inspection.json": "551a86b9dca0a71458ef84ccf10072aef55c4d67d412be924d52022210043ce3",
+  "source/cs877_custom.py": "bffde35c91f2ef0ba9d1c896ed015be787fb30ab5d96536ef4a1a9b241caf0f2",
+  "source/yolov8n_cs877_baseline.yaml": "f0d46490b5f209f74b9d3863d1e0f08986559c4dba656f84b01e8e16e4d13110",
+  "run/results.csv": "8890d88353748db038b5b97f65de7300729395880384afe2b4655b6ccb97f7b6",
+  "run/args.yaml": "ecf39bc78f772b887b94e51c1c429ebab99b810da68e42ebefc6a24d1b148c28",
+  "run/weights/best.pt": "6a04e5e0439410668055ebfc775d2f4dd11ce67deeddad6e95199e5f0e15ca1f",
+  "run/weights/last.pt": "c4dbfd05e63e41b709d5290a62c111a450b1210c25b050785778d6f5bc86af95",
+  "continuation_summary.json": "dbe9ca5a89000f7049e4e852124567494a0e7b7d5ac5350bdd10d1b221df1288"
+}

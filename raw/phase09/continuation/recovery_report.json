@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checkpoint_sha256": "4b0da24a68f90c0c0a93a951854e3fea390bcdb729c21c543e374cf474cf0300",
+  "dataset_manifest_sha256": "5315b5fa2bccdbbbaf2f124c1b5b2d15bf9cb01cc2bf48e20616bf53c9fb24d8",
+  "verified_image_label_pairs": 12000,
+  "images_per_split": {
+    "train": 8400,
+    "val": 1200,
+    "test": 2400
+  },
+  "runtime_model_artifacts_verified": 10,
+  "training_started": false,
+  "test_evaluated": false
+}

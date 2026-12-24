@@ -1,0 +1,9 @@
+Checkpoint,Class,Images,Instances,Precision,Recall,mAP50,mAP50-95
+original_50ep,D00_Longitudinal,503,809,0.537,0.538,0.534,0.274
+original_50ep,D10_Transverse,267,426,0.491,0.435,0.437,0.184
+original_50ep,D20_Alligator,362,455,0.605,0.572,0.61,0.305
+original_50ep,D40_Pothole,148,298,0.421,0.258,0.285,0.114
+finetuned_50plus50ep,D00_Longitudinal,503,809,0.591,0.553,0.572,0.297
+finetuned_50plus50ep,D10_Transverse,267,426,0.522,0.42,0.448,0.204
+finetuned_50plus50ep,D20_Alligator,362,455,0.628,0.585,0.619,0.313
+finetuned_50plus50ep,D40_Pothole,148,298,0.48,0.319,0.323,0.129

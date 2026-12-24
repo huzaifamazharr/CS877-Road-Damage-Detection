@@ -46,5 +46,17 @@
   "custom_seed42_complete.zip": {
     "sha256": "11a81d9379fa30c871b1c46adbff15a1ee047ab1554958ed91a163e1c8e41437",
     "verified_members": 11
+  },
+  "CS877_Phase09_Continue50_complete.zip": {
+    "sha256": "5e3398f4b26b87b921c8fef546388e265eb837a46a9f89884e3f7d553bb12779",
+    "verified_members": 12,
+    "included_members": 11,
+    "verification": "member hashes matched original internal manifest"
+  },
+  "CS877_Phase09_PairedVal_20261224_010605.zip": {
+    "sha256": "a863e383268dbc4b49fbb616bdc59c7bd373c67f270c0679db155508249ec079",
+    "verified_members": 2,
+    "included_members": 2,
+    "verification": "exact submitted ZIP SHA-256 and ZIP CRC verified"
   }
 }

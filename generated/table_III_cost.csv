@@ -1,5 +1,5 @@
-Measure,Baseline,Custom,Change (%)
-Parameters (M),3.01 ± 0.00,2.56 ± 0.00,-15.03
+Measure,Baseline,Custom,Δ (%)
+Parameters (M),3.011628,2.559060,-15.03
 Train time (min),31.15 ± 0.18,33.69 ± 0.04,8.15
 Peak reserved (GiB),4.77 ± 0.00,5.01 ± 0.02,5.08
 Inference (ms/image),2.48 ± 0.10,2.82 ± 0.08,13.89

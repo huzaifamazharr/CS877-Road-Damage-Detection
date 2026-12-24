@@ -18,17 +18,20 @@ This single command verifies the frozen manifest, checkpoint linkage, all six ma
 | Fig. 1: Matched class differences | generated/fig1_class_deltas.png |
 | Table V: 25 vs 50 epoch validation | generated/table_V_budget.csv |
 | Fig. 2: Validation learning curves | generated/fig2_learning_curves.png |
-| Table VI: Literature context | generated/table_VI_literature.csv |
+| Table VI: Additional 50-epoch fine-tuning (paired validation) | generated/table_VI_finetune.csv |
+| Table VII: Literature context | generated/table_VII_literature.csv |
 | Numeric statements in prose | generated/prose_numeric_evidence.json, test_by_seed.csv, paired_deltas.csv, dataset_country_counts.csv |
 | Metric agreement checks | generated/metric_recomputation_check.csv |
 
-The tables present mean ± sample SD over three seeds except exact parameter counts and the exploratory single-seed analysis. Percentages are scaled from raw fractions, and percentage-point changes use unrounded means. Table VI is regenerated from accurately transcribed published values with DOI and table locators in raw/literature_context.csv, not reproduced model runs. Table I and V are transposed for the narrow IEEE Access columns; Table III displays exact parameter counts in millions; Table VI displays baseline → modified values. The report is in manuscript/ (editable source, course PDF and manuscript plan).
+The tables present mean ± sample SD over three seeds except exact parameter counts and the exploratory single-seed analysis. Percentages are scaled from raw fractions, and percentage-point changes use unrounded means. Table VI uses original paired-validation JSON aggregate metrics and checks their checkpoint linkage; raw matching arrays were not saved for Phase09, so AP is not independently recomputed for this exploratory stage. Table VII is regenerated from transcribed published values with DOI and table locators in raw/literature_context.csv, not reproduced model runs. All seven CSVs follow the manuscript table layout. Table III displays exact parameter counts in millions; Table VII displays baseline → modified values. The report is in manuscript/ (editable Word and LaTeX sources, course PDF and updated one-page manuscript plan).
 
 ## Raw evidence
 * raw/dataset/evidence/: final image/label hashes, source inventory, mapping audit, grouping and split plan, sample review and freeze evidence. Dataset manifest SHA-256: 5315b5fa2bccdbbbaf2f124c1b5b2d15bf9cb01cc2bf48e20616bf53c9fb24d8.
 * raw/primary/archives/: original archive members for all six 25-epoch runs, including per-epoch results.csv, arguments, training audit, model source, protocols and checkpoint hashes.
 * raw/primary/holdout/: six raw NPZ matching arrays, per-class CSVs, test results, protocols and original summary CSVs. The source archive member hashes were verified on extraction; image panels are not redistributed.
 * raw/exploratory/: independent seed-0 50-epoch runs and the validation-only comparison.
+* raw/phase09/continuation/: original continuation protocol, arguments, 50-epoch results.csv, audit and summary, checkpoint hashes and model source. The final 50+50 checkpoint is initialized from the prior best checkpoint with a new optimizer, not an uninterrupted 100-epoch schedule.
+* raw/phase09/paired_validation/: exact aggregate JSON and data YAML from the verified paired-validation ZIP; the rounded per-class console excerpt is separately labeled as a transcription. Both checkpoints were evaluated on the same 1,200 validation images; neither was tested in Phase09.
 * raw/preflight/ and model/: pinned runtime inventory, CPU smoke test and exact module/YAML/trainer excerpts; primary model module hash bffde35c91f2ef0ba9d1c896ed015be787fb30ab5d96536ef4a1a9b241caf0f2.
 * raw/archive_inventory.json: exact hashes of the user-preserved original ZIPs. An archive member hash count of zero for the dataset ZIP means that there was no top-level member hash inventory used by this extraction step; its final manifest is independently hash-verified.
 * raw/repo_payload_sha256.json: hashes of raw and model files in this package. Original archive manifests may list files intentionally omitted from the repository (images, weights and wheel).
@@ -41,6 +44,7 @@ The user retained complete checkpoint/recovery ZIPs separately; these are intent
 3. notebooks/CS877_Phase06_Matched_25Epochs.ipynb: 06-01 creates the fixed protocol. Run 06-02 once per variant/seed (baseline, custom; 0, 42, 123) by setting VARIANT and SEED. Always preserve downloaded complete-run backups. Use GPU0 only.
 4. notebooks/CS877_Phase07_Recovery_and_Evaluation.ipynb: attach the original six completed run archives using the recovery input expected by the notebook (CS877_Six_Completed_Runs_Recovery.zip). Run the numbered recovery cells, 07-01 and 07-02. These use the same six frozen checkpoints, not new weights or tuned models.
 5. notebooks/CS877_Phase08_Matched_50Epochs.ipynb: 08-01, independently train 08-02 / 08-03, then 08-04. Requires original seed-0 25-epoch reference archives; no test evaluation. This phase is exploratory.
+6. Phase09: the continuation setup, training arguments, exact checkpoint hashes, per-epoch audit and paired-validation settings are available under raw/phase09/. A standalone Phase09 notebook was not supplied; these records support report regeneration, not a turnkey rerun of that training stage.
    
 Kaggle training environment: Ultralytics 8.4.219, Torch 2.11.0+cu130, CUDA 13.0, Tesla T4, 640px, batch 32, SGD, lr0 0.01, AMP starting scale 128, identical protocol. Grid-sampling backward is not guaranteed deterministic even with warn-only deterministic mode. Notebook cells enforce archival integrity and refuse overwrites; re-running in an existing completed run directory is not required. All original archive names and hashes are in raw/archive_inventory.json. If recovering from only the completed run ZIPs, the combined recovery bundle can be reconstructed by attaching the user-preserved six ZIPs in the organized structure identified in Cell 07-00R/07-01; do not replace checkpoints with similarly named but different files.
 

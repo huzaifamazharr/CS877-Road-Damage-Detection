@@ -1,0 +1,15 @@
+Source: user-supplied CELL 09-05 paired standalone validation console excerpt.
+The following rows are transcribed from the printed output, at the displayed precision.
+No post-inference arrays, full-precision per-class data, or new test evaluation were supplied.
+Original 50 epochs
+Class Images Instances P R mAP50 mAP50-95
+D00_Longitudinal 503 809 0.537 0.538 0.534 0.274
+D10_Transverse 267 426 0.491 0.435 0.437 0.184
+D20_Alligator 362 455 0.605 0.572 0.61 0.305
+D40_Pothole 148 298 0.421 0.258 0.285 0.114
+Finetuned 50 + 50 epochs
+Class Images Instances P R mAP50 mAP50-95
+D00_Longitudinal 503 809 0.591 0.553 0.572 0.297
+D10_Transverse 267 426 0.522 0.42 0.448 0.204
+D20_Alligator 362 455 0.628 0.585 0.619 0.313
+D40_Pothole 148 298 0.48 0.319 0.323 0.129

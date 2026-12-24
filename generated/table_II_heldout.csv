@@ -1,4 +1,4 @@
-Metric (%),Baseline,Custom,Delta (pp)
+Metric (%),Baseline,Custom,Δ (pp)
 Precision,46.86 ± 0.41,46.84 ± 1.04,-0.02
 Recall,40.18 ± 0.62,41.34 ± 0.12,1.16
 mAP50,39.31 ± 0.62,40.31 ± 0.58,1.00

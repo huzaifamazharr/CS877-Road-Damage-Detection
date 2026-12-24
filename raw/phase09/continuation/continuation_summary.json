@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETE",
+  "experiment": "50 additional epochs, custom seed 0",
+  "completed_additional_epochs": 50,
+  "starting_checkpoint_sha256": "4b0da24a68f90c0c0a93a951854e3fea390bcdb729c21c543e374cf474cf0300",
+  "best_checkpoint_sha256": "6a04e5e0439410668055ebfc775d2f4dd11ce67deeddad6e95199e5f0e15ca1f",
+  "last_checkpoint_sha256": "c4dbfd05e63e41b709d5290a62c111a450b1210c25b050785778d6f5bc86af95",
+  "successful_optimizer_steps": 13148,
+  "elapsed_minutes": 66.97045047245,
+  "returned_validation_metrics": {
+    "metrics/precision(B)": 0.5574126403432407,
+    "metrics/recall(B)": 0.4662238339076822,
+    "metrics/mAP50(B)": 0.4896509783899585,
+    "metrics/mAP50-95(B)": 0.23550697649441515,
+    "fitness": 0.23550697649441515
+  },
+  "optimizer_state_restored": false,
+  "test_evaluations": 0,
+  "initialization_repair": {
+    "previous_error": "Fresh comparison only: unexpected checkpoint initialization.",
+    "previous_training_updates": 0,
+    "resolution": "Construct custom model using the original trainer without passing pretrained weights, then strictly load the verified checkpoint state dictionary before training.",
+    "original_module_unchanged": true,
+    "training_protocol_unchanged": true,
+    "failed_directory": "/kaggle/working/CS877_Phase09_Continue50/failed_attempts/initialization_failed_20261223_234314_610820"
+  },
+  "interrupted_epoch_record": {
+    "status": "interrupted_before_validation",
+    "additional_epoch": 1,
+    "loss_container_type": "dict",
+    "training_losses": {
+      "box_loss": 1.6535835266113281,
+      "cls_loss": 1.7940763235092163,
+      "dfl_loss": 1.7485860586166382
+    },
+    "successful_optimizer_steps": 263,
+    "first_weight_max_abs_change": 0.011131823062896729,
+    "validation_completed": false,
+    "checkpoint_saved": false,
+    "error": "Epoch audit expected a tensor, but trainer.tloss was a dictionary."
+  },
+  "backup_errors": []
+}
